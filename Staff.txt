@@ -1,0 +1,3 @@
+S0001,Smith Johns,Male,smithjohn@gmail.com,@staff123
+S0002,Amanda Lees,Female,amanda.lee@gmail.com,@staff123
+S0003,Robert Tan,Male,robert.tan@gmail.com,@staff123

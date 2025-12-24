@@ -1,0 +1,13 @@
+C0001,034234235243,Peperoni Pizzass,Male,pizza@gmail.com,@customer123
+C0002,324234234234,Chicken Peperoni,Female,pizza2@gmail.com,@customer1234
+C0003,984723984723,Margherita Pizza,Male,pizza3@gmail.com,@bruhwhat
+C0004,129384712937,BBQ Chickens,Female,pizza4@gmail.com,@customer123
+C0005,564738291045,Hawaiian Pizza,Male,pizza5@gmail.com,@customer123
+C0007,020402020302,minekap,Male,minekap@mail.com,@minekap
+C0008,020202939392,Minekap,Male,minekap@mail.com,@Minekap
+C0009,212233221233,Pajeet,Male,indiasao@mail.com,@Pajeet
+C0010,051020149298,Minekap,Male,min@mail.com,@Minekap
+C0011,283828182828,Phuah,Male,phuah@mail.com,@Phuah
+C0012,020202020202,dickson,Male,dickson@mail.com,@dickson
+C0013,039292929292,SImmmm,Male,sim@mail.com,@SImmmm
+C0014,051029393939,hi,Male,hi@mail.com,@hi
